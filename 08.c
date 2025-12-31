@@ -12,3 +12,7 @@ int main() {
 
     return 0;
 }
+
+// Output 
+// 44
+// Even
