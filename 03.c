@@ -9,4 +9,5 @@ int main() {
     return 0;
 }
 // output 
-//
+// Enter number : 22 33
+// 22+33 = 55

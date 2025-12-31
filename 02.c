@@ -5,3 +5,6 @@ int main() {
     printf("Age: 20");
     return 0;
 }
+// output 
+//Priyanshu Yadu
+//20

@@ -12,4 +12,6 @@ int main() {
     return 0;
 }
 //output 
-// 
+// Integer: 10
+// float :5.50
+//character : A

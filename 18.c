@@ -13,3 +13,6 @@ int main() {
     printf("Sum = %d", sum);
     return 0;
 }
+// Output 
+// Enter 2*2 Element : 1 5 3 6
+// Sum = 15

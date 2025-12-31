@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
     int a, b;
     char op;
@@ -18,3 +17,7 @@ int main() {
     }
     return 0;
 }
+// Output 
+// Enter Operator(+ - * /): +
+// ENter Two Number : 44 55
+// Result = 99

@@ -21,3 +21,6 @@ int main() {
 
     return 0;
 }
+// Output 
+// Enter 5 element : 1 2 3 4 5 
+// Sorted array : 1 2 3 4 5

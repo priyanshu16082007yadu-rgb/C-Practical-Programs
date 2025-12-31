@@ -14,3 +14,6 @@ int main() {
 
     return 0;
 }
+// Output 
+// 33 44 55
+// max = 55

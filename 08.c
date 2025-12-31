@@ -14,5 +14,5 @@ int main() {
 }
 
 // Output 
-// 44
-// Even
+// 44 //even
+

@@ -14,4 +14,4 @@ int main() {
 }
 
 // Output 
-//
+// a= 10, b=5

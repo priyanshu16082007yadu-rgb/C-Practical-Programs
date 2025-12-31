@@ -14,3 +14,9 @@ int main() {
 
     return 0;
 }
+
+// Output 
+// length : 5
+// copy : World
+// Concat : World!
+// compare : 0

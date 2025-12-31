@@ -11,3 +11,6 @@ int main() {
     printf("Sum = %d", sum);
     return 0;
 }
+// Output 
+// enter n : 33
+// Sum : 561
